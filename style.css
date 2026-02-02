@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    background-image: url("abc.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+}
+
+.container {
+    margin-top: 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.dropdown {
+    position: relative;
+    margin-bottom: 15px;
+    z-index: 10;
+}
+
+/* Dil seçme butonu – normalde 4 köşe yuvarlak */
+.dropdown-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    background: white;
+    min-width: 140px;
+    border-radius: 10px;
+}
+
+/* AÇIKKEN: alt köşeler SİVRİ (90°) */
+.dropdown.open .dropdown-btn {
+    border-radius: 10px 10px 0 0;
+}
+
+.arrow {
+    margin-left: 8px;
+    font-size: 12px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+
+    border: 1px solid #ccc;
+    border-top: none;
+    background: white;
+
+    /* SADECE alt köşeler yuvarlak */
+    border-radius: 0 0 10px 10px;
+    overflow: hidden;
+}
+
+.dropdown-content div {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.dropdown-content div:hover {
+    background: #f0f0f0;
+}
+
+/* 🎯 ASIL ÇÖZÜM */
+.video-wrapper {
+    width: 512px;
+    max-width: 80vw;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.site-title {
+    position: fixed;
+    top: 24px;
+    left: 24px;
+
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+
+    color: #ffffff;
+
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+    opacity: 0.85;
+    user-select: none;
+    pointer-events: none;
+}
